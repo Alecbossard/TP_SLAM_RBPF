@@ -1,0 +1,6 @@
+Windows-11-10.0.26200-SP0
+Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+Python 3.12.6
+NumPy 2.5.5
+SciPy 1.18.1
+Matplotlib 3.11.2

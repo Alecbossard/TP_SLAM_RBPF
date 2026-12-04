@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+~$*.docx
+.DS_Store
+run_output/
+
+# Original teaching files supplied separately by UPSSITECH.
+/dataSimulationA.py
+/ellipse.py
